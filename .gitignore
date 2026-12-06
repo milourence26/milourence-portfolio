@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+coverage/
+*.log
+.env*
+!.env.example
+
+# Keep stray PDFs out of Git, but allow the public resume PDF to deploy.
+*.pdf
+!public/*.pdf
