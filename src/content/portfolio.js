@@ -137,6 +137,7 @@ export const portfolio = {
       number: "06",
       title: "Personal Expense Tracker",
       period: "July – September 2024",
+      liveUrl: "https://personal-expense-tracker-three-sage.vercel.app",
       stack: ["React", "Firebase", "JavaScript", "Chart.js"],
       highlights: [
         {
