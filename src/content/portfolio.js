@@ -119,17 +119,26 @@ export const portfolio = {
     },
     {
       number: "05",
-      title: "Appointment Booking System",
-      period: "October – December 2024",
-      stack: ["React", "Node.js", "Express.js", "MySQL"],
+      title: "Shutterpix Photography Booking & Portfolio Platform",
+      period: "December 2024 (Modernized)",
+      liveUrl: "https://shutterpix-next.vercel.app",
+      repoUrl: "https://github.com/milourence26/shutterpix-next",
+      stack: [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL (Neon)",
+        "Drizzle ORM",
+        "Better Auth",
+        "Vercel Blob",
+      ],
       highlights: [
         {
           label: "Application scope",
-          text: "User registration and login with appointment scheduling forms.",
+          text: "Photography studio storefront with a public live availability calendar, structured time slots, package add-ons, calendar export, and Customer, Editor, and Admin dashboards.",
         },
         {
           label: "Backend scope",
-          text: "Booking management and an administrative dashboard using Express endpoints and MySQL.",
+          text: "Server-side booking conflict prevention, studio blackout dates, cloud image uploads with Vercel Blob, and Drizzle ORM queries backed by Neon PostgreSQL.",
         },
       ],
     },
